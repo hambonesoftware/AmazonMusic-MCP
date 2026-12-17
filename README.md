@@ -44,6 +44,7 @@ Copy .env.example to .env. Set MUSIC_MODE=amazon and MCP_TRANSPORT=stdio. Set a 
 - music::catalog — catalog searches and playlist tracks
 - music::library:read — library
 - music::history — listening history
+- music::favorites:read — followed artists
 - music::library — playlist changes (only if needed)
 
 Run npm start in stdio mode from a local MCP client, using the repository directory as the working directory. For Codex, register the local command with an absolute path:
