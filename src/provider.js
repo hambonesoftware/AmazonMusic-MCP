@@ -66,7 +66,7 @@ export class AmazonProvider {
   }
   library({kind, ...page}) {
     const paths = { tracks:'/me/tracks', liked:'/me/tracks/liked', history:'/me/player/recently-played',
-      owned:'/me/playlists/owned', followed:'/me/playlists/followed', albums:'/me/albums', artists:'/me/artists/followed' };
+      owned:'/me/playlists/owned', followed:'/me/playlists/followed', albums:'/me/albums', artists:'/me/artists' };
     return this.request(paths[kind], {params:pageParams(page)});
   }
   playlistTracks({playlistId, ...page}) {
